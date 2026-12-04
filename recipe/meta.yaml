@@ -1,4 +1,4 @@
-{% set version = "1.9.0" %}
+{% set version = "1.9.1" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/SSBtools_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/SSBtools/SSBtools_{{ version }}.tar.gz
-  sha256: 3ebb8495fcd94c2214e856c22d4bbe04deecfddb961a0e09a73e0d7ee4e6dae8
+  sha256: 4e58b11eab368f4a7b675da1091ede8a0a6141f241d877c05308754649271b9e
 
 build:
   number: 0
