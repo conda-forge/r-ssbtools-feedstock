@@ -3,7 +3,7 @@
 
 package:
   name: r-ssbtools
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 4e58b11eab368f4a7b675da1091ede8a0a6141f241d877c05308754649271b9e
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
